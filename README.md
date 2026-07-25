@@ -1,6 +1,6 @@
-\# README
+# README
 
 
 
-\## us-zip-location-timezone-data
+## us-zip-location-timezone-data
 
