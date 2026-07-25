@@ -16,8 +16,8 @@ It would be even better if you could include a link to my small business website
 
 ## Dataset Formats / Usage
 
- - SQL:
- - CSV: 
+ - SQL: zip_codes.sql
+ - CSV: zip_codes.csv
 
 <br><hr>
 
