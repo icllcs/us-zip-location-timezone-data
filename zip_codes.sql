@@ -1,11 +1,25 @@
--- phpMyAdmin SQL Dump
--- version 5.2.3
--- https://www.phpmyadmin.net/
---
--- Host: 127.0.0.1:3306
--- Generation Time: Jul 25, 2026 at 08:09 AM
--- Server version: 11.4.12-MariaDB-ubu2404
--- PHP Version: 8.1.34
+-- An SQL dataset including US Zip Codes, Cities, States, Counties, Location (lat/long), and Time Zones
+-- https://github.com/j-isreal/us-zip-location-timezone-data
+
+/*
+*    A dataset including US Zip Codes, Cities, States, Counties, Location (lat/long), and Time Zones
+*    Copyright (C) 2026 Isreal Consulting, LLC.  All rights reserved.
+*
+*    This program is free software: you can redistribute it and/or modify
+*    it under the terms of the GNU Affero General Public License as published
+*    by the Free Software Foundation, either version 3 of the License, or
+*    (at your option) any later version.
+*
+*    This program is distributed in the hope that it will be useful,
+*    but WITHOUT ANY WARRANTY; without even the implied warranty of
+*    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+*    GNU Affero General Public License for more details.
+*
+*    You should have received a copy of the GNU Affero General Public License
+*    along with this program.  If not, see <https://www.gnu.org/licenses/>.
+*
+*    Contact us: Isreal Consulting, LLC - https://www.icllc.cc/contact
+*/
 
 SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
 START TRANSACTION;
@@ -16,10 +30,6 @@ SET time_zone = "+00:00";
 /*!40101 SET @OLD_CHARACTER_SET_RESULTS=@@CHARACTER_SET_RESULTS */;
 /*!40101 SET @OLD_COLLATION_CONNECTION=@@COLLATION_CONNECTION */;
 /*!40101 SET NAMES utf8mb4 */;
-
---
--- Database: `petserv2db`
---
 
 -- --------------------------------------------------------
 
@@ -33899,10 +33909,6 @@ INSERT INTO `zip_codes` (`id`, `zip`, `city`, `state_code`, `county_name`, `coun
 (33785, '99999', 'Nationwide', 'NN', 'Nationwide', 99999, 999, NULL, NULL, NULL);
 
 --
--- Indexes for dumped tables
---
-
---
 -- Indexes for table `zip_codes`
 --
 ALTER TABLE `zip_codes`
@@ -33911,10 +33917,6 @@ ALTER TABLE `zip_codes`
   ADD KEY `idx_lat_lng` (`lat`,`lng`),
   ADD KEY `idx_city_state` (`city`,`state_code`),
   ADD KEY `idx_zip_timezone` (`timezone`);
-
---
--- AUTO_INCREMENT for dumped tables
---
 
 --
 -- AUTO_INCREMENT for table `zip_codes`
