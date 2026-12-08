@@ -24,13 +24,16 @@ It would be even better if you could include a link to my small business website
 ## us-zip-location-timezone-data
 
 
-https://github.com/j-isreal/us-zip-location-timezone-data
+https://j-isreal.github.devs.icllc.cc/
 
+https://github.com/j-isreal/us-zip-location-timezone-data
 
 <hr size="1">
 
 ### Provided By
 
-© 2026 Isreal Consulting, LLC.  
+[Jacob Isreal, Developer](https://j-isreal.github.devs.icllc.cc/)
 
-https://www.icllc.cc
+© 2026 [Isreal Consulting, LLC](https://www.icllc.cc/).  All rights reserved.
+
+
